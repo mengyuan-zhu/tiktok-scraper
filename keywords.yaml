@@ -1,0 +1,12 @@
+searches:
+- query: AI, Woman
+  mode: keyword
+settings:
+  scroll_rounds: 6
+  delay_between_searches:
+    min: 5
+    max: 12
+  delay_between_scrolls:
+    min: 2
+    max: 5
+  max_videos_per_query: 10
