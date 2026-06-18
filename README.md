@@ -29,7 +29,20 @@
 3. 如果显示版本号（如 `Python 3.12.x`），说明已安装，跳到第二步
 4. 如果提示安装"Command Line Tools"，点击"安装"，等待完成后重新运行上面的命令
 
-### 第二步 — 启动工具
+### 第二步 — 给 launch.command 添加权限（只需做一次）
+
+从 GitHub 下载的文件默认没有执行权限，需要手动开启：
+
+1. 打开"终端"（Terminal）
+2. 输入以下命令，把路径替换成你实际的文件夹位置，回车：
+   ```
+   chmod +x ~/Downloads/tiktok-scraper-main/launch.command
+   ```
+   > 注意：`~/` 已经代表你的用户目录，不要重复写 `/Users/你的名字/`
+
+3. 没有任何提示输出就说明成功了
+
+### 第三步 — 启动工具
 
 1. 在 Finder 中找到 `tiktok_scraper` 文件夹
 2. **双击 `launch.command`**
